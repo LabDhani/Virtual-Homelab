@@ -17,7 +17,7 @@ This repository contains hands-on technical documentation, attack simulations, a
 | No. | Scenario                           | Attack Tool     | Documentation                                                               |
 | :-- | :--------------------------------- | :-------------- | :-------------------------------------------------------------------------- |
 | 1.  | **SSH Brute-Force**                | Hydra           | [View Incident Report](./incident-reports/ssh-bruteforce-hydra.md)          |
-| 2.  | **Web Application Attacks (SQLi)** | DVWA / Browser  | [View Incident Report](./incident-reports/sql-injection.mdsql-injection.md) |
+| 2.  | **Web Application Attacks (SQLi)** | DVWA / Browser  | [View Incident Report](./incident-reports/sql-injection.md)                 |
 | 3.  | **Network Reconnaissance**         | Nmap, WireShark | [View Incident Report](./incident-reports/nmap-recon.md)                    |
 
 ---
