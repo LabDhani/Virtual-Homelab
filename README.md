@@ -38,10 +38,10 @@ This repository documents my structured learning notes, investigation methodolog
 
 | Course                               | Badge Earned                     | Focus Area                             | Write-Up / Notes                                             |
 | :----------------------------------- | :------------------------------- | :------------------------------------- | :----------------------------------------------------------- |
-| **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./LetsDefend/soc-fundamentals.md)       |
-| **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./LetsDefend/network-fundamentals.md)   |
-| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./LetsDefend/investigate-siem-alert.md) |
-| **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./LetsDefend/siem-101.md)               |
+| **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./soc-fundamentals/soc-fundamentals.md)       |
+| **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./network-fundamentals/network-fundamentals.md)   |
+| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./siem-alert/investigate-siemalert.md) |
+| **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./siem-101/siem-101.md)               |
 
 ### 3. Blue Team Labs Online (BTLO)
 
