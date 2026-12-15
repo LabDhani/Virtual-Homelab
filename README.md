@@ -22,13 +22,33 @@ This repository contains hands-on technical documentation, attack simulations, a
 
 ---
 
-## 🏆 Hands-on Training & Blue Team Labs
+# 🏆 Hands-on Training & Blue Team Labs
 
-| No. | Platform                     | Module/Challenge | Focus |
-| :-- | :--------------------------- | :--------------- | :---- |
-| 1.  | TryHackMe                    |                  |       |
-| 2.  | LetsDefend.io                |                  |       |
-| 3.  | Blue Team Labs Online (BTLO) |                  |
+This repository documents my structured learning notes, investigation methodologies, and challenge/course completions across defensive cybersecurity platforms (**Blue Team Labs Online**, **LetsDefend**, and **TryHackMe**).
+
+> **Note on Ethics & Platform Rules:** In compliance with platform policies, raw flags and direct quiz answers for active challenges are omitted. Documentation focuses on investigation workflows, analytical methodologies, and key defensive takeaways.
+
+### 1. TryHackMe
+
+| Room                      | Path / Focus                        | Write-Up / Notes                                           |
+| :------------------------ | :---------------------------------- | :--------------------------------------------------------- |
+| **SOC Role in Blue Team** | Defensive Security & SOC Operations | [View Notes & Proof](./TryHackMe/soc-role-in-blue-team.md) |
+
+### 2. LetsDefend
+
+| Course                               | Badge Earned                     | Focus Area                             | Write-Up / Notes                                             |
+| :----------------------------------- | :------------------------------- | :------------------------------------- | :----------------------------------------------------------- |
+| **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./LetsDefend/soc-fundamentals.md)       |
+| **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./LetsDefend/network-fundamentals.md)   |
+| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./LetsDefend/investigate-siem-alert.md) |
+| **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./LetsDefend/siem-101.md)               |
+
+### 3. Blue Team Labs Online (BTLO)
+
+| Challenge             | Category                 | Write-Up / Notes                                  |
+| :-------------------- | :----------------------- | :------------------------------------------------ |
+| **Phishing Analysis** | Security Operations (SO) | [View Notes & Badge](./BTLO/phishing-analysis.md) |
+| **The Report**        | Security Operations (SO) | [View Notes & Badge](./BTLO/the-report.md)        |
 
 ---
 
