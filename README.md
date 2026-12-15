@@ -14,11 +14,11 @@ This repository contains hands-on technical documentation, attack simulations, a
 
 ## 📂 Incident Investigation Reports
 
-| No. | Scenario                           | Attack Tool     | Documentation                                                               |
-| :-- | :--------------------------------- | :-------------- | :-------------------------------------------------------------------------- |
-| 1.  | **SSH Brute-Force**                | Hydra           | [View Incident Report](./incident-reports/ssh-bruteforce-hydra.md)          |
-| 2.  | **Web Application Attacks (SQLi)** | DVWA / Browser  | [View Incident Report](./incident-reports/sql-injection.md)                 |
-| 3.  | **Network Reconnaissance**         | Nmap, WireShark | [View Incident Report](./incident-reports/nmap-recon.md)                    |
+| No. | Scenario                           | Attack Tool     | Documentation                                                      |
+| :-- | :--------------------------------- | :-------------- | :----------------------------------------------------------------- |
+| 1.  | **SSH Brute-Force**                | Hydra           | [View Incident Report](./incident-reports/ssh-bruteforce-hydra.md) |
+| 2.  | **Web Application Attacks (SQLi)** | DVWA / Browser  | [View Incident Report](./incident-reports/sql-injection.md)        |
+| 3.  | **Network Reconnaissance**         | Nmap, WireShark | [View Incident Report](./incident-reports/nmap-recon.md)           |
 
 ---
 
@@ -38,17 +38,17 @@ This repository documents my structured learning notes, investigation methodolog
 
 | Course                               | Badge Earned                     | Focus Area                             | Write-Up / Notes                                             |
 | :----------------------------------- | :------------------------------- | :------------------------------------- | :----------------------------------------------------------- |
-| **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./LetsDefend/soc-fundamentals.md)       |
-| **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./LetsDefend/network-fundamentals.md)   |
-| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./LetsDefend/investigate-siem-alert.md) |
-| **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./LetsDefend/siem-101.md)               |
+| **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./e-learning/soc-fundamentals.md)       |
+| **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./e-learning/network-fundamentals.md)   |
+| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./e-learning/investigate-siem-alert.md) |
+| **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./e-learning/siem-101.md)               |
 
 ### 3. Blue Team Labs Online (BTLO)
 
-| Challenge             | Category                 | Write-Up / Notes                                  |
-| :-------------------- | :----------------------- | :------------------------------------------------ |
-| **Phishing Analysis** | Security Operations (SO) | [View Notes & Badge](./BTLO/phishing-analysis.md) |
-| **The Report**        | Security Operations (SO) | [View Notes & Badge](./BTLO/the-report.md)        |
+| Challenge             | Category                 | Write-Up / Notes                                        |
+| :-------------------- | :----------------------- | :------------------------------------------------------ |
+| **Phishing Analysis** | Security Operations (SO) | [View Notes & Badge](./e-learning/phishing-analysis.md) |
+| **The Report**        | Security Operations (SO) | [View Notes & Badge](./e-learning/the-report.md)        |
 
 ---
 
