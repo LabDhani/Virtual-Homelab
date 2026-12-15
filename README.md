@@ -40,7 +40,7 @@ This repository documents my structured learning notes, investigation methodolog
 | :----------------------------------- | :------------------------------- | :------------------------------------- | :----------------------------------------------------------- |
 | **SOC Fundamentals**                 | SOC Member                       | SOC Operations, Roles & Tools          | [View Notes & Badge](./e-learning/soc-fundamentals.md)       |
 | **Network Fundamentals**             | Network Cable                    | TCP/IP, OSI Model & Network Protocols  | [View Notes & Badge](./e-learning/network-fundamentals.md)   |
-| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./e-learning/investigate-siem-alert.md) |
+| **How to Investigate a SIEM Alert?** | How to Investigate a SIEM Alert? | Alert Triage & Investigation Playbooks | [View Notes & Badge](./e-learning/investigate-siemalert.md) |
 | **SIEM 101**                         | SIEM 101                         | SIEM Fundamentals & Log Correlation    | [View Notes & Badge](./e-learning/siem-101.md)               |
 
 =======
