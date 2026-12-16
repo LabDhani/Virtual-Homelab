@@ -12,6 +12,7 @@
 - **Module Syllabus & Key Technical Concepts:**
 
 1. **Types of Networks:** Classified network architectures by geographical scale from largest to smallest (**WAN > MAN > LAN > PAN**) to understand network perimeter boundaries.
+   ![LetsDefend Network Fundamentals](./network-fundamentals/intro.png)
    ![LetsDefend Network Fundamentals](./network-fundamentals/types-of-networks.png)
 
 ---
