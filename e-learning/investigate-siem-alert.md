@@ -39,7 +39,7 @@
 5. **Endpoint Security & Process Analysis:** Verified host-level execution artifacts (process tree, network actions, terminal history, and browser history) to confirm malware execution and determine containment requirements (host isolation & IOC blocking).
    ![LetsDefend How to Investigate a SIEM Alert](./investigate-siem-alert/endpoint-analysis.png)
    ![LetsDefend How to Investigate a SIEM Alert](<./investigate-siem-alert/endpoint-analysis(1).png>)
-   ![LetsDefend How to Investigate a SIEM Alert](<./investigate-siem-alert/endpoint-analysis(2).png>)
+   ![LetsDefend How to Investigate a SIEM Alert](./investigate-siem-alert/result.png)
 
 - **SOC Relevance:**
   - Demonstrates practical proficiency in multi-source log correlation (Email Security + Firewall/Network Logs + EDR Process Telemetry) and structured SOC playbook execution.
