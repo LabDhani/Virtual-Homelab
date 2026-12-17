@@ -1,55 +1,55 @@
 # Real Phishing Gopay
 
-## Phishing Investigation: GoPay Brand Impersonation (`gopay.co.id` Spoofing)
+## Overview
 
-## 1. Executive Summary
-
-- **Investigation Date:** October 22, 2026
-- **Incident Type:** Phishing / Brand Impersonation (Credential Harvesting)
-- **MITRE ATT&CK Mapping:** T1566.002 (Phishing: Spearphishing Link) & T1583.001 (Acquire Infrastructure: Domains)
-- **Initial Vector:** Suspicious SMS/WA message impersonating official GoPay support sent to a close contact
-- **Analysis Tool:** `urlscan.io` (Web Sandbox & Infrastructure Analysis)
-- **Verdict:** **True Positive — Malicious Phishing Campaign** (Zero-Day / Unclassified by automated engines at time of triage)
+- **Date:** October 22, 2026
+- **Vector:** Forwarded WhatsApp message (Social Engineering / Smishing)
+- **Tools Used:** `urlscan.io`, `VirusTotal`
+- **Result:** Confirmed Phishing (Brand Impersonation)
 
 ---
 
-## 2. Investigation & Sandbox Analysis (`urlscan.io`)
+## 1. Initial Incident (WhatsApp)
 
-To safely analyze the suspicious link without exposing a local browser to potential drive-by downloads or credential harvesting forms, the URL was submitted to the `urlscan.io` public sandbox (`Scan ID: October 22, 2026, 13:30:34 UTC`).
+A close contact received a forwarded WhatsApp message claiming there was a suspicious **GoPay PayLater loan request of IDR 4,000,000** from an unknown device (`Oppo Reno 05 - Android 13`).
 
-### Key Forensic Findings
+The message pressured the victim to immediately cancel the transaction via a fake link (`hxxps://pusat-bantuan-gopay-co-id.pages.dev/4n1`) and warned them not to open their official GoPay app—a classic tactic to prevent the victim from verifying their actual account balance.
 
-1. **HTTP 302 Redirection Chain (Evasion Technique):**
-   - **Submitted URL:** `hxxps://pusat-bantuan-gopay-co-id[.]pages[.]dev/4n1` (Hosted on Cloudflare Pages free tier, registered ~1 month prior).
-   - **Effective Destination URL:** Redirected via `HTTP 302` to `hxxps://websitee[.]idd[.]fwh[.]is/gopay.co.id/4n1/` (Newly registered domain, only **2 days old** at the time of analysis, utilizing path spoofing `/gopay.co.id/` to deceive mobile users).
-2. **Infrastructure & Certificate Analysis:**
-   - **Primary Resolved IP:** `172.66.44.117` (`AS13335` — Cloudflare, Inc., US), used to mask the underlying origin hosting server.
-   - **Network Footprint:** Contacted 7 IPs across 3 countries and 8 domains over 9 HTTP transactions.
-   - **TLS/SSL Certificate:** Free automated certificate issued by **WE1** (Google Trust Services) on October 20, 2026 (valid for 3 months), demonstrating how attackers use HTTPS to appear legitimate.
-3. **Visual & Brand Impersonation Verification:**
-   - **Page Title:** `"GoPay Indonesia - Layanan Resmi"`
-   - **Sandbox Screenshot:** Rendered a cloned GoPay customer support portal (_"Pusat Bantuan Gopay - Support"_) featuring fake help menu options designed to lure victims into entering sensitive account credentials or OTPs.
-4. **Detection Gap Analysis (Zero-Day Nature):**
-   - Both `urlscan.io` and **Google Safe Browsing** returned _"No classification"_ because the final payload domain (`websitee[.]idd[.]fwh[.]is`) had only been live for 2 days. This highlights why manual SOC triage and sandbox inspection are critical when automated reputation feeds have not yet flagged fresh phishing infrastructure.
-
-![urlscan.io Phishing Investigation](../threat-intel/real-phising.png)
-![urlscan.io Phishing Investigation](../threat-intel/phising-report.png)
+![WhatsApp Phishing](../threat-intel/real-phising.png)
 
 ---
 
-## 3. Indicators of Compromise (IoCs) _(Defanged)_
+## 2. Sandbox & Redirection Analysis (`urlscan.io`)
 
-| Indicator Type         | Value (Defanged)                                      | Context / Notes                                    |
-| :--------------------- | :---------------------------------------------------- | :------------------------------------------------- |
-| **Initial Lure URL**   | `hxxps://pusat-bantuan-gopay-co-id[.]pages[.]dev/4n1` | Cloudflare Pages redirector (`HTTP 302`)           |
-| **Final Phishing URL** | `hxxps://websitee[.]idd[.]fwh[.]is/gopay.co.id/4n1/`  | Credential harvesting page using URL path spoofing |
-| **Domain**             | `websitee[.]idd[.]fwh[.]is`                           | Newly registered (2 days old)                      |
-| **IP Address**         | `172[.]66[.]44[.]117`                                 | Cloudflare CDN proxy (`AS13335`)                   |
+Instead of opening the link directly, I ran it through **`urlscan.io`** to inspect the network behavior and page content safely:
+
+- **Redirect Chain:** The initial `.pages.dev` URL performed an `HTTP 302` redirect to `hxxps://websitee.idd.fwh.is/gopay.co.id/4n1/`.
+- **Domain Age & Hosting:** The final domain (`websitee.idd.fwh.is`) was registered only **2 days prior** and routed behind Cloudflare (`172.66.44.117`). It also used URL path spoofing (`/gopay.co.id/`) to look legitimate on mobile screens.
+- **Page Content:** The sandbox screenshot showed a cloned _"Pusat Bantuan GoPay"_ support page designed to steal user credentials/OTPs.
+- **Initial Detection Gap:** Because the final domain was brand new (2 days old), both `urlscan.io` and Google Safe Browsing showed _"No classification"_ during the initial scan.
+
+![urlscan.io Analysis](../threat-intel/phising-report.png)
 
 ---
 
-## 4. Containment & Remediation Recommendations
+## 3. Threat Intelligence Check (`VirusTotal`)
 
-1. **User Advisories:** Advised the recipient not to interact with the link, never share OTP/PIN codes, and verify support requests strictly through the official GoPay/Gojek mobile application.
-2. **Abuse Reporting & Takedown:** Submitted phishing abuse reports to the hosting/CDN providers (**Cloudflare Abuse** for the `.pages.dev` redirector and the `.is` registrar/host) and flagged the URL on **Google Safe Browsing** / **urlscan.io** to protect other potential victims.
-3. **Enterprise Defense Equivalent:** In a corporate SOC environment, block both domains at the Secure Web Gateway (SWG) / DNS sinkhole and query proxy logs to ensure no other users accessed the URLs.
+Checking the initial redirector URL (`hxxps://pusat-bantuan-gopay-co-id.pages.dev/4n1`) on **VirusTotal** confirmed malicious activity, with **7/93 security vendors** (including BitDefender, ESET, Fortinet, and Netcraft) flagging it as **Phishing / Malicious**.
+
+![VirusTotal Detection](../threat-intel/virus-total.png)
+
+---
+
+## 4. Indicators of Compromise (IoCs)
+
+- **URL:** `hxxps://pusat-bantuan-gopay-co-id.pages.dev/4n1`
+- **Final Payload URL:** `hxxps://websitee.idd.fwh.is/gopay.co.id/4n1/`
+- **Malicious Domain:** `websitee.idd.fwh.is`
+- **Resolved IPs:** `172.66.44.117`, `172.66.44.189` (Cloudflare)
+
+---
+
+## 5. Action Taken
+
+- Advised the contact to ignore the message, block the sender, and never click links outside the official GoPay/Gojek app.
+- Reported the phishing URLs to **Cloudflare Abuse** and **Google Safe Browsing** for takedown.

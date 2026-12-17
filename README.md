@@ -54,9 +54,9 @@ This repository documents my structured learning notes, investigation methodolog
 
 ## 🔍 Threat Intelligence & OSINT Investigations
 
-| Case Study                             | Attack Vector                      | Tools Used          | Key Findings                                                                                                                                                 | Report                                                        |
-| :------------------------------------- | :--------------------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------ |
-| **GoPay Brand Impersonation Phishing** | SMS Phishing (`HTTP 302` Redirect) | `urlscan.io`, OSINT | Identified newly registered domain (`websitee[.]idd[.]fwh[.]is`, 2 days old) using URL path spoofing (`/gopay.co.id/`) to evade automated reputation engines | [View Full Case Study](./threat-intel/real-phishing-gopay.md) |
+| Case Study                             | Attack Vector                      | Tools Used          | Key Findings                                                                                                                                           | Report                                                        |
+| :------------------------------------- | :--------------------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------ |
+| **GoPay Brand Impersonation Phishing** | SMS Phishing (`HTTP 302` Redirect) | `urlscan.io`, OSINT | Identified newly registered domain (`websitee.idd.fwh.is`, 2 days old) using URL path spoofing (`/gopay.co.id/`) to evade automated reputation engines | [View Full Case Study](./threat-intel/real-phishing-gopay.md) |
 
 ---
 
